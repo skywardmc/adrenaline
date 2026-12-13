@@ -1,15 +1,15 @@
 name = "Adrenaline"
 author = "SkywardMC"
-version = "26.5.1+mc26.3.fabric"
+version = "26.6.0+mc26.3.fabric"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "53d3cda3e34914c3bae2daea6d3cafa006c04cb7346d458ec7780d2e8fd739fd"
+hash = "357edd8569ba1433ce638e84a51ed32fc03429da792bab38a966ba31beea078c"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "26.3"
 
 [options]
