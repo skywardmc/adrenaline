@@ -1,6 +1,6 @@
 name = "Material Rule Compiler"
 filename = "zmatcomp-1.1.4+26.3.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/vnpqfrJN/versions/leHh7bGQ/zmatcomp-1.1.4%2B26.3.jar"
