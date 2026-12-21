@@ -95,12 +95,12 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "9cb9fbb7431ed58a8bb7bf25d1b9fcc8706fc57400db7acffef06e25971552fa"
+hash = "e54161378bec6b190aa9239faef55f85f52d8f83e088785ebb1d824617c678eb"
 metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "a05bebdc1d3bf384ca96b0d8e80e3d4e27a74d1e991d783e1cfe9ffa0a688c97"
+hash = "ec028635d04f4ac12ea92c37a6db83c7fa07af731f9514de47a9d7ed7141ac89"
 metafile = true
 
 [[files]]
@@ -150,17 +150,17 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e243aee66d3bce50082e7d61936f535688002ea81d021d0808fd6cdd40b6bd66"
+hash = "e3e3f0682b5f1fcd32fc8dea2b6f7da7aca9dfcee5855bd76afd017051b247a3"
 metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "285520a64d166c14344e054ac33619d38871fbe0f2702f538d42503b36ca5428"
+hash = "d9ae238f6297064d7bd7cb86fdbdfef7eb61c9b05be0e1af205d109b505ac22e"
 metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "62b351fa55e61a36efa5530ea2dcbbbf8662ac791e42656fc28cef6d6918e623"
+hash = "58ca89a133d8537a9dea0951a40217ee64a920f09ea0be6d59931a4efa3c73f2"
 metafile = true
 
 [[files]]

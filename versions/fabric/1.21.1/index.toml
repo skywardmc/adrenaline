@@ -95,7 +95,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "5482adfb3ff0ef59a3b47da0b6732d30f759f806510ec9a183c4e58043f17209"
+hash = "6de8101510e53b4e92fbc1bf1a1fd330ae802311bc18a5598918d2759cbaf9e7"
 metafile = true
 
 [[files]]
@@ -155,12 +155,12 @@ metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "f986bc5133c2b1e09e9f907fc697e05769f6ede25c03355a7248ea9f77b64b4e"
+hash = "bc50ef941b1b4ee9ef5aefc906f199ca77912c77fdcfb1988bae844cb46cd95f"
 metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "53e01bde67391ead9e5bcf1e86479aebd9ddb0345f871ce4b49afd655b238523"
+hash = "554d3d034f9e7aa3c7580536bd6b17bfec88cdc55da0d68e88a661ffb2d1f354"
 metafile = true
 
 [[files]]

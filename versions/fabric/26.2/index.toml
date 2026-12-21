@@ -35,7 +35,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "3b595914f1f17df22385f1349bb9bdcbe0824f525d7bfc29d1ab9628aab84e31"
+hash = "868f46ae1bf7ff2ee3f262760c2f4ee397d6c0bef21a8ddfcc06dbe583fef156"
 metafile = true
 
 [[files]]
@@ -95,12 +95,12 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "fcd0dedf8a47b5e5e298cb9e26fe8f9bb3be8ac892e7ad238f8f781c0faaf2bd"
+hash = "a7fa0f823aaeb1ee062e91f24f74c78a827eb13316d3fe030b7384b37246e53a"
 metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "f3c7ce4714f71b5d95212230d2d52544eb43723bc4664decb250b89dd52593af"
+hash = "b61a4cd5083253bec1d8e93b403ca43b1ab95564435080e724413a0dcbd3dab2"
 metafile = true
 
 [[files]]
@@ -160,7 +160,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "039e320e70b118ce3699090d5f1aeb267013e1886cc13e2de29e09b9fd33abf0"
+hash = "0a108a9ee858dbf6d72cf4f44359665a76964cfae1f148ef397f739dea7613e8"
 metafile = true
 
 [[files]]
